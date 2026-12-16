@@ -1305,10 +1305,12 @@ https://gitee.com/adgain_sdk/AdGainSDK_Android_Adapter/tree/master/admate
 
 | 广告类型 | 广告类名称                                          |
 | -------- | --------------------------------------------------- |
+| 初始化   | com.ubimax.adapter.adgain.AdGainInitManager         |
 | 开屏     | com.ubimax.adapter.adgain.AdGainSplashAdapter       |
 | 插屏     | com.ubimax.adapter.adgain.AdGainInterstitialAdapter |
 | 激励视频 | com.ubimax.adapter.adgain.AdGainRewardAdapter       |
 | 原生混合 | com.ubimax.adapter.adgain.AdGainFeedAdapter         |
+| Banner   | com.ubimax.adapter.adgain.AdGainBannerAdapter       |
 
 ### 步骤1：添加自定义网络
 
